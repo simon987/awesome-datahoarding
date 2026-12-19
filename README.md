@@ -100,6 +100,7 @@ Feel free to contribute!
 **[`^        back to top        ^`](#)**
 
 * [BorgBackup](https://www.borgbackup.org/): Deduplicating archiver with compression and encryption
+* [nodh](https://github.com/uttam-gelot/nodh): Plain-file incremental backup CLI and desktop app in Rust that keeps files browsable without the tool, verifies copies with BLAKE3, supports S3-compatible storage, and indexes files, tags, and notes in SQLite so unplugged drives remain searchable
 
 ## Compression
 
