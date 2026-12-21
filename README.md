@@ -201,6 +201,7 @@ Feel free to contribute!
 * [GSmartControl](https://gsmartcontrol.shaduri.dev/): Easy to use Multi-OS S.M.A.R.T. utility with an easy to understand graphical interface
 * [Hard Drive Sentinel](https://www.hdsentinel.com/): Multi-OS SSD and HDD monitoring and analysis software
 * [smartmontools](https://www.smartmontools.org/): Control and monitor storage systems using the (SMART) built into most modern ATA/SATA, SCSI/SAS and NVMe disks
+* [SSDFit](https://ssdfit.com): Free browser-based external SSD, enclosure and device compatibility checker based on manufacturer specifications.
 
 ## Data recovery
 
